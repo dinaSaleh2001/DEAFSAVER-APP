@@ -87,10 +87,30 @@ The application needed to identify environmental sounds and notify the user abou
 * Improve accessibility and user experience.
 * Add more emergency and safety features.
 
+## 🚀 Getting Started
+
+You need the [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart 3).
+
+```bash
+git clone https://github.com/dinaSaleh2001/DEAFSAVER-APP.git
+cd DEAFSAVER-APP
+flutter pub get
+flutter run
+```
+
+### Emergency notifications
+
+For security, this repository does not include the Firebase service account key, so sending notifications is turned off by default. To test it locally with your own key:
+
+```bash
+flutter run --dart-define=FCM_SERVICE_ACCOUNT_BASE64=<your key file, base64 encoded>
+```
+
+Do not publish an app built this way, because the key can be extracted from it. In production, send notifications from a backend server.
+
 ## 👩‍💻 Developer
 
 **Dina Saleh**
 
 * GitHub: [dinaSaleh2001](https://github.com/dinaSaleh2001)
 * LinkedIn: [Dina Saleh](https://www.linkedin.com/in/dina-saleh-a815b8249/)
-*
